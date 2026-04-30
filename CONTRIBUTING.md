@@ -5,17 +5,17 @@ Thanks for helping improve `opencode-permission-audit`.
 ## Development Setup
 
 ```sh
-npm install
-npm run check
+bun install
+bun run check
 ```
 
 Before opening a pull request, run:
 
 ```sh
-npm run typecheck
-npm run lint
-npm test
-npm run build
+bun run typecheck
+bun run lint
+bun run test
+bun run build
 ```
 
 ## Pull Requests

@@ -24,14 +24,14 @@ Set `OPENCODE_PERMISSION_AUDIT_DIR` to use a different directory.
 Install dependencies and build the package:
 
 ```sh
-npm install
-npm run build
+bun install
+bun run build
 ```
 
 For local OpenCode use, copy the plugin source into your OpenCode plugin directory:
 
 ```sh
-npm run install:local
+bun run install:local
 ```
 
 That writes:
@@ -74,20 +74,36 @@ Example entry:
 }
 ```
 
+## Permission Reports
+
+Generate an evidence-backed permission report:
+
+```sh
+bunx opencode-permission-audit report --since 7d
+```
+
+For local development:
+
+```sh
+bun src/cli.ts report --since 7d --min-approvals 2
+```
+
+The report groups repeated permission decisions and suggests `opencode.json` rules only when a pattern has enough grants and no denials. Review suggestions before applying them.
+
 ## Development
 
 ```sh
-npm install
-npm run check
+bun install
+bun run check
 ```
 
 Useful commands:
 
-- `npm run typecheck`
-- `npm run lint`
-- `npm test`
-- `npm run build`
-- `npm run format`
+- `bun run typecheck`
+- `bun run lint`
+- `bun run test`
+- `bun run build`
+- `bun run format`
 
 ## Security
 
